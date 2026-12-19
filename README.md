@@ -73,7 +73,7 @@ The two Spider-Man suits occupy separate slots. The Void and Darkhold are transf
 
 The poster and wallpaper feature the in-game 3D models, including The Void and Darkhold Strange. The eclipse background was created with ImageGen.
 
-[Landscape ? 3840 ? 2160](artwork/wallpaper.webp) ? [Portrait ? 2400 ? 3600](artwork/poster.webp)
+[Landscape · 3840 × 2160](artwork/wallpaper.webp) · [Portrait · 2400 × 3600](artwork/poster.webp)
 
 <a href="artwork/poster.webp"><img src="artwork/poster.webp" width="440" alt="Doctor Doom above the heroes under a solar eclipse"></a>
 
