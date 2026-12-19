@@ -1,0 +1,1335 @@
+[
+ {
+  "name": "Captain America",
+  "bpm": 104,
+  "passive": "Đỡ chuẩn bằng E để giữ một lệnh phản công. Q được cộng lực nhưng không tiêu lệnh; R mới tiêu lệnh. F bắt khiên tạo dấu để R mạnh hơn.",
+  "skills": [
+   {
+    "title": "Phi khiên liên hoàn",
+    "cd": 2.7,
+    "power": 33,
+    "type": 0,
+    "colors": [
+     "#C9D9E6",
+     "#E94743"
+    ],
+    "description": "Xuyên 2 hàng, gây 33 sát thương; có lệnh phản công cộng 16. Mở cửa sổ bắt khiên trong 2,2 giây. Có lệnh đánh thêm hàng thứ ba. Trúng đích dội 16 sang một mục tiêu bên cạnh chưa trúng khiên.",
+    "english": "Throw straight through two rows, bouncing toward the middle. A counter adds 16. Catch within 2.2s. A counter reaches row three. On contact, skip for 16 to an untouched adjacent target.",
+    "englishTitle": "Ricochet Relay"
+   },
+   {
+    "title": "Thành lũy tiên phong",
+    "cd": 5,
+    "power": 0,
+    "type": 0,
+    "colors": [
+     "#93D9FF",
+     "#F7F4E9"
+    ],
+    "description": "Tạo 42 điểm khiên trong 3 giây. Đỡ trong khoảng 0,38 giây đầu tích một lệnh phản công. Giảm hồi F 1,5 giây. Hất đạn thường và ghìm lính trước mặt.",
+    "english": "Gain 42 shield for 3s. Guard in the first 0.38s to bank one counter. Cut 1.5s from F. Swat shots and pin the front line.",
+    "englishTitle": "Vanguard Guard"
+   },
+   {
+    "title": "Phản kích phá giáp",
+    "cd": 5.2,
+    "power": 23,
+    "type": 0,
+    "colors": [
+     "#DA3740",
+     "#F8BF69"
+    ],
+    "description": "Lướt né 1,2 giây. Nếu dùng trong 2,2 giây sau Q: cộng 24 sát thương, phá hố và đánh dấu địch trong 5 giây. Bắt khiên phá giáp 3 giây và trói lính 1,2 giây. Bắt khiên đánh dấu hai làn bên.",
+    "english": "Evade for 1.2s. Catch Q to add 24 damage, break pits and mark for 5s. Catching shreds armor for 3s and roots minions for 1.2s. A catch marks both other lanes.",
+    "englishTitle": "Shield Breaker"
+   },
+   {
+    "title": "Hiệu lệnh tổng công",
+    "cd": 10,
+    "power": 78,
+    "type": 0,
+    "colors": [
+     "#E9EBFF",
+     "#EA3242"
+    ],
+    "description": "Hồi 14 HP và làm mới F. Tiêu lệnh phản công để cộng 35 sát thương, hoặc cộng 58 nếu mục tiêu đã bị đánh dấu; đồng thời tăng 2 hàng và ngắt boss 0,9 giây. Có lệnh đánh cả ba làn. Hai đợt phá giáp lần lượt đánh hai làn còn lại.",
+    "english": "Heal 14 and reset F. Spend the counter for +35 or +58 on a mark, two more rows and a 0.9s interrupt. A counter sweeps all lanes. Two staggered strikes shred the other lanes.",
+    "englishTitle": "Rallying Charge"
+   }
+  ]
+ },
+ {
+  "name": "Black Panther",
+  "bpm": 126,
+  "passive": "Dự trữ tối đa 34 động năng từ E hấp thụ một đòn. Q/F khai thác dấu truy đuổi; chỉ R tiêu kho động năng.",
+  "skills": [
+   {
+    "title": "Vuốt truy săn",
+    "cd": 2.1,
+    "power": 28,
+    "type": 0,
+    "colors": [
+     "#CDD6FC",
+     "#878BFF"
+    ],
+    "description": "Gây 28 sát thương, đánh dấu 5 giây và chuẩn bị một lần vồ nhanh. Dấu giúp Q/F bỏ qua kháng của boss. Đánh lại dấu cộng 12. Đánh dấu cả lính làn kề.",
+    "english": "Mark for 5s and prime a fast pounce. Subsequent Q and F ignore boss resistance on marked targets. Repeat marks add 12. Also mark adjacent minions.",
+    "englishTitle": "Predator Claw"
+   },
+   {
+    "title": "Giáp tích động",
+    "cd": 5.2,
+    "power": 0,
+    "type": 2,
+    "colors": [
+     "#703BD4",
+     "#EE9AFF"
+    ],
+    "description": "Trong 1,4 giây, hấp thụ trọn một đòn; tích sát thương đã hấp thụ thành động năng, tối đa 34. Cửa sổ kết thúc sau một lần hấp thụ. Không tạo điểm khiên. Giảm hồi Q và F 1 giây. Hút lính nhẹ từ hai bên.",
+    "english": "Absorb one hit within 1.4s. Store up to 34 kinetic energy. Cut 1s from Q and F. Draw light foes inward.",
+    "englishTitle": "Kinetic Reserve"
+   },
+   {
+    "title": "Vồ khóa mồi",
+    "cd": 4.6,
+    "power": 24,
+    "type": 0,
+    "colors": [
+     "#945AF4",
+     "#F8F5FF"
+    ],
+    "description": "Lướt né 1,1 giây. Mục tiêu có dấu chịu thêm 18 sát thương; nếu Q đã chuẩn bị cú vồ, lần dùng này chỉ hồi 0,48 giây. Giữ lính tại chỗ 1,3 giây. Ghim thêm lính có dấu ngoài làn đáp.",
+    "english": "Evade for 1.1s. A marked hit adds 18. A primed pounce has a 0.48s cooldown. Pin minions for 1.3s. Pin marked minions on the flanks.",
+    "englishTitle": "Pinning Pounce"
+   },
+   {
+    "title": "Chấn động Wakanda",
+    "cd": 9,
+    "power": 65,
+    "type": 2,
+    "colors": [
+     "#651898",
+     "#D970FF"
+    ],
+    "description": "Gây 65 cộng toàn bộ động năng; mục tiêu đã có dấu cộng thêm 18. Mỗi 12 động năng mở thêm một hàng, làm tròn lên. Có động năng sẽ làm chậm 1,15 giây. Tiêu kho động năng, đánh dấu địch và làm mới Q/F. Từ 28 động năng, phá giáp cả ba làn. Sau 0,44 giây, kích nổ các dấu bằng động năng đã tích.",
+    "english": "Spend all kinetic energy as damage. Add 18 on marks and one row per 12 energy, rounded up. Slow for 1.15s if charged. Mark and reset Q/F. At 28 energy, shred all lanes. Detonate marks after 0.44s using stored kinetic energy.",
+    "englishTitle": "Wakandan Shockwave"
+   }
+  ]
+ },
+ {
+  "name": "Iron Man",
+  "bpm": 132,
+  "passive": "Q và F nạp điện, tối đa 3 vạch. E và R dùng chung nguồn điện: chọn sửa giáp hay giữ điện cho Unibeam.",
+  "skills": [
+   {
+    "title": "Pháo cộng hưởng",
+    "cd": 2.4,
+    "power": 29,
+    "type": 2,
+    "colors": [
+     "#9BEFFF",
+     "#FFFFF5"
+    ],
+    "description": "Gây 29 sát thương và nạp một vạch điện, tối đa 3. Giữ 0,35 giây hoặc bắn khi đang bay: thêm 10 sát thương, thêm một hàng và đánh dấu 5 giây. Mỗi pin có sẵn cộng 6. Q cường hóa bắn thêm hai tên lửa vào mục tiêu có dấu.",
+    "english": "Gain one cell. Hold 0.35s or fire in flight for +10, another row and a 5s lock. Add 6 per prior cell. Charged fire launches two missiles at marked foes.",
+    "englishTitle": "Resonant Repulsor"
+   },
+   {
+    "title": "Tái tạo động cơ",
+    "cd": 6,
+    "power": 0,
+    "type": 2,
+    "colors": [
+     "#72DFFC",
+     "#F3BD5C"
+    ],
+    "description": "Tiêu một vạch điện để hồi 28 HP; hết điện hồi 14 HP. Luôn đánh dấu mục tiêu cho R. Không tạo khiên. Dùng pin giảm hồi F 2 giây. Một tên lửa bám đúng mục tiêu vừa khóa.",
+    "english": "Spend one cell to heal 28, or heal 14 if empty. Lock a target for R. Spending a cell cuts 2s from F. A missile tracks the locked target.",
+    "englishTitle": "Thruster Repair"
+   },
+   {
+    "title": "Tăng tốc phản lực",
+    "cd": 5,
+    "power": 0,
+    "type": 2,
+    "colors": [
+     "#FFA03C",
+     "#FFF5BA"
+    ],
+    "description": "Bay 3,2 giây và nạp một vạch điện. Khi bay, Q tự có hiệu ứng khóa mục tiêu. Hồi ngay Q. Quét đạn và khóa mục tiêu hai bên.",
+    "english": "Fly for 3.2s, gain a cell and fire charged Q instantly. Refresh Q. Clear flank shots and lock targets.",
+    "englishTitle": "Afterburner"
+   },
+   {
+    "title": "Hội tụ lò phản ứng",
+    "cd": 9,
+    "power": 108,
+    "type": 2,
+    "colors": [
+     "#71E9FF",
+     "#FFFFFF"
+    ],
+    "description": "Gây 108 + 15 mỗi vạch điện; mục tiêu đã có dấu cộng 12. Tiêu hết điện. Đủ 3 vạch sẽ phá hố và đánh thêm 2 hàng, tổng 5 hàng. Đủ pin phá giáp cả ba làn. Bắn thêm hai nhịp, mỗi nhịp cộng 4 mỗi pin.",
+    "english": "Pierce three rows. Spend all cells for +15 each and add 12 on locks. Three cells pierce five rows and clear pits. Full cells shred all lanes. Two follow-up bursts gain 4 per cell.",
+    "englishTitle": "Reactor Convergence"
+   }
+  ]
+ },
+ {
+  "name": "Hulk",
+  "bpm": 84,
+  "passive": "Nhận sát thương hoặc phá vật cản bằng Q/F để tích tối đa 3 Nộ. Sau 5 giây không được làm mới, mất một nấc; các nấc tiếp theo giảm cách nhau 2 giây. E giữ có thể tiêu một Nộ; R tiêu hết.",
+  "skills": [
+   {
+    "title": "Sóng nộ gamma",
+    "cd": 3.2,
+    "power": 43,
+    "type": 0,
+    "colors": [
+     "#B5D5A1",
+     "#D6C4AA"
+    ],
+    "description": "Vỗ tay gây 43 sát thương qua 2 hàng, phá hố và xóa đòn boss thông thường bị chạm. Phá vật cản giúp tích Nộ. Từ 2 Nộ đánh cả ba làn. Sóng thứ hai ghìm lính tới hàng ba.",
+    "english": "Clap through two rows. Aim toward an adjacent lane to include it. Clear pits and ordinary shots. Broken obstacles grant Rage. Two Rage cover all lanes. A second wave pins foes through row three.",
+    "englishTitle": "Gamma Clap"
+   },
+   {
+    "title": "Tim khổng lồ",
+    "cd": 8,
+    "power": 0,
+    "type": 0,
+    "colors": [
+     "#60943B",
+     "#CDFF84"
+    ],
+    "description": "Nhấn để hồi 18 HP. Giữ 0,35 giây khi có Nộ: tiêu một nấc để hồi 47 HP. Tiêu Nộ hồi ngay F. Gầm ghìm lính làn kề, sát thương tăng theo Nộ.",
+    "english": "Heal 18. Hold 0.35s to spend one Rage and heal 47 instead. Spending Rage resets F. Roar pins nearby lanes and scales with Rage.",
+    "englishTitle": "Titan Heart"
+   },
+   {
+    "title": "Thiên thạch xanh",
+    "cd": 5.6,
+    "power": 21,
+    "type": 0,
+    "colors": [
+     "#738363",
+     "#CCC0AA"
+    ],
+    "description": "Bật lên 1,6 giây, gây 21 sát thương và phá hố. Phá vật cản giúp tích Nộ. Cộng 12 mỗi Nộ. Đáp xuống tạo dư chấn trên hai làn còn lại.",
+    "english": "Leap for 1.6s. Damage the landing lane and smash pits and obstacles for Rage. Add 12 per Rage. Landing also shakes both other lanes.",
+    "englishTitle": "Gamma Meteor"
+   },
+   {
+    "title": "Địa chấn cuồng nộ",
+    "cd": 12,
+    "power": 83,
+    "type": 0,
+    "colors": [
+     "#829353",
+     "#CEFF50"
+    ],
+    "description": "Gây 83 + 20 mỗi Nộ và thêm một hàng mỗi Nộ. Đủ 3 Nộ ngắt boss 1,25 giây. Tiêu hết Nộ; sau đó có 3 dư chấn cách nhau 0,55 giây, mỗi đợt gây 18 + 4 × số Nộ lúc tung chiêu. Đủ Nộ phá hố cả ba làn. Sau 1,84 giây, đất nứt phá giáp trên ba làn.",
+    "english": "Spend Rage for +20 and one row per stack. Three interrupt for 1.25s. Three aftershocks follow your lane at 0.55s intervals, dealing 18 + 4 per stack. Full Rage breaks pits in every lane. At 1.84s, fissures shred armor across three lanes.",
+    "englishTitle": "Worldbreaker Quake"
+   }
+  ]
+ },
+ {
+  "name": "Thor",
+  "bpm": 96,
+  "passive": "Ném/gọi búa về và phản kích tích tối đa 3 điện. R tiêu điện để tăng cả đòn mở đầu lẫn từng nhịp bão.",
+  "skills": [
+   {
+    "title": "Búa xuyên mây",
+    "cd": 3,
+    "power": 36,
+    "type": 0,
+    "colors": [
+     "#A7B7C8",
+     "#FFDF86"
+    ],
+    "description": "Ném búa gây 36 sát thương và tích một điện. Bấm lại trong 2,4 giây để gọi về dù Q đang hồi: thêm 18 sát thương, thêm một hàng và tích thêm một điện. Ném khi bay cộng 18 và một hàng. Búa trúng gọi sét đánh dấu một mục tiêu khác.",
+    "english": "Throw for one charge. Recall within 2.4s to deal 18 along the return path and gain another charge. Air throws add 18 and a row. On hit, chain lightning marks another foe.",
+    "englishTitle": "Skyhammer"
+   },
+   {
+    "title": "Hộ vệ sấm sét",
+    "cd": 5.7,
+    "power": 0,
+    "type": 1,
+    "colors": [
+     "#FFA728",
+     "#FFF4D7"
+    ],
+    "description": "Mở cửa sổ 1,1 giây để chặn một đòn và phản 160% sát thương đã tính kháng của đòn đó; tích một điện. Không tạo khiên. Nếu búa đang ở xa, gọi búa về để gây thêm 18 sát thương và tích điện. Giảm hồi F 2,4 giây. Tạo màn sét chặn đạn thường ở làn kề.",
+    "english": "Block one hit in 1.1s and return 160% of its resisted damage. Gain one charge. Also recall a distant hammer. Cut 2.4s from F. Intercept shots in adjacent lanes.",
+    "englishTitle": "Thunder Guard"
+   },
+   {
+    "title": "Lốc thần sấm",
+    "cd": 5.5,
+    "power": 17,
+    "type": 1,
+    "colors": [
+     "#984526",
+     "#FFC448"
+    ],
+    "description": "Bay 3,2 giây, gây 17 sát thương. Nếu búa đang ở xa: gọi về, thêm 18 sát thương, thêm một hàng và tích một điện. Cộng 8 mỗi điện tích có sẵn và xóa đạn khi có điện. Gọi hai tia sét lên mục tiêu có dấu.",
+    "english": "Fly for 3.2s. Recall a distant hammer for 18 extra damage and one charge. Add 8 per prior charge and clear shots if charged. Call two bolts onto marked targets.",
+    "englishTitle": "Tempest Ascent"
+   },
+   {
+    "title": "Phán quyết Asgard",
+    "cd": 10,
+    "power": 78,
+    "type": 1,
+    "colors": [
+     "#FFB12F",
+     "#FFFFF0"
+    ],
+    "description": "Đòn mở đầu gây 78 + 19 mỗi điện; thêm một hàng mỗi điện. Có điện sẽ ngắt boss 0,9 giây. Tiêu hết điện, gọi bão 5 giây với 10 đợt sét cách nhau 0,5 giây; mỗi đợt gây 15 + 4 × số điện ban đầu. Đủ điện phá giáp cả ba làn. Mỗi điện tích thêm một loạt sét hai bên.",
+    "english": "Spend charges for +19 and one extra row each. Any charge interrupts for 0.9s. Ten bolts strike every 0.5s for 15 + 4 per charge. Full charge shreds all lanes. Each charge adds a flank volley.",
+    "englishTitle": "Asgard Judgment"
+   }
+  ]
+ },
+ {
+  "name": "Doctor Strange",
+  "bpm": 108,
+  "passive": "Q/E/F mỗi lần tung tích một ấn, tối đa 3. Dùng R ngắn để tung Cuồng phong Watoomb; giữ R khi đủ ấn để mở Darkhold. Tướng không cần đỡ bằng khiên để tích ấn.",
+  "skills": [
+   {
+    "title": "Lôi phép Balthakk",
+    "cd": 2.5,
+    "power": 38,
+    "type": 1,
+    "colors": [
+     "#F99023",
+     "#FFE7A6"
+    ],
+    "description": "Gây 38 sát thương qua 2 hàng và tích một ấn. Giữ 0,65 giây: thay sát thương gốc bằng 76, phá giáp/hố và đánh dấu 3 giây. Q tích ấn cả khi không có boss.",
+    "english": "Pierce two rows and gain a seal. Hold 0.65s for 76 damage, armor and pit break, and a 3s mark. Fire through an open portal."
+   },
+   {
+    "title": "Dải lụa Cyttorak",
+    "cd": 5.5,
+    "power": 32,
+    "type": 1,
+    "colors": [
+     "#96132A",
+     "#FF5943"
+    ],
+    "description": "Gây 32 sát thương qua 2 hàng, tích một ấn, ngắt boss và làm chậm 1,8 giây. Đây là dải trói phép, không phải khiên.",
+    "english": "Bind two rows, slow the road and interrupt for 1.8s. Gain a seal."
+   },
+   {
+    "title": "Cổng Kamar-Taj",
+    "cd": 6,
+    "power": 35,
+    "type": 1,
+    "colors": [
+     "#F86E19",
+     "#FFD67C"
+    ],
+    "description": "Gây 35 sát thương, né 1,6 giây, bay 3,2 giây và tích một ấn. Dịch chuyển sang làn được chọn là an toàn. Bấm F lần nữa trong 2 giây để trở về. Trong cửa sổ cổng, đòn boss chạm vào có thể bị trả lại.",
+    "english": "Blink to safety, evade for 1.6s and fly for 3.2s. Gain a seal. Return within 2s. Portals reflect ordinary shots."
+   },
+   {
+    "title": "Cuồng phong Watoomb",
+    "cd": 11,
+    "power": 90,
+    "type": 1,
+    "colors": [
+     "#27DBCE",
+     "#FFBC49"
+    ],
+    "description": "Nhấn R tiêu toàn bộ ấn. Gọi n là số ấn lúc thả. Mở 90 + 15n, bốn nhịp mỗi nhịp 20 + 5n, kết 65 + 20n. Hồi 11 giây. Giữ 0,45 giây khi đủ 3 ấn, HP từ 15% và R sẵn sàng để mở nghi thức 0,65 giây thay cho cuồng phong.",
+    "english": "Spend all seals. Open for 90 + 15 per seal, then four gusts of 20 + 5 per seal. Finish on the release lane for 65 + 20 per seal at 2s. Hold 0.45s with 3 seals and at least 15% HP for Darkhold."
+   }
+  ]
+ },
+ {
+  "name": "Dark Strange",
+  "bpm": 72,
+  "passive": "Tồn tại 18 giây, có thể kéo dài tối đa 25 giây tính từ lúc vào dạng. Mỗi lần hạ mục tiêu có hiệu lực sẽ hồi 2 HP và thêm 0,5 giây trong giới hạn trên. Tăng 35% sát thương loại Phép; mất 1,5% HP tối đa mỗi giây. Tự thoát khi hết hạn hoặc HP dưới 15%. Chuyển dạng làm mới Q/E/F; khi trở về R hồi 22 giây.",
+  "skills": [
+   {
+    "title": "Giao hưởng điên loạn",
+    "cd": 2,
+    "power": 85,
+    "type": 1,
+    "colors": [
+     "#7B14E8",
+     "#D49EFF"
+    ],
+    "description": "Đòn chính 85 Phép, giữ 0,65 giây thành 170 và phá giáp/hố. Hai nhịp cách nhau 0,32 giây, mỗi nhịp 19 hoặc 28 khi giữ. Khi khe mở, sau 0,23 giây khe giải phóng một xung bằng 90% đòn chính đã tăng 35%, không nhân hệ số lần hai.",
+    "english": "Hold 0.65s for 170 damage and armor and pit break. Two notes deal 19 or 28 each, 0.32s apart. An open rift echoes 90% of the amplified main hit after 0.23s."
+   },
+   {
+    "title": "Bầy oan hồn",
+    "cd": 8,
+    "power": 0,
+    "type": 1,
+    "colors": [
+     "#5200B8",
+     "#C482FF"
+    ],
+    "description": "Trong 4 giây, tám lần hút cách nhau 0,5 giây gây 16 Phép mỗi lần, tăng thành 30 nếu khe đang mở lúc dùng E. Hồi 25% sát thương thực, giảm khoảng 50% sát thương nhận và giữ phản kích hút máu. Không tạo khiên.",
+    "english": "Drain every 0.5s for 4s. Each soul deals 16 or 30 with a rift. Heal 25% of actual damage. Absorb and retaliate against half of incoming damage."
+   },
+   {
+    "title": "Mộng hành đa vũ trụ",
+    "cd": 9,
+    "power": 115,
+    "type": 1,
+    "colors": [
+     "#6B0CE0",
+     "#B36BFF"
+    ],
+    "description": "Gây 115 Phép, rạch một khe trên làn phát trong 6 giây. Khe tăng cường Q và E. Bấm lại để dịch tới khe và nổ 72, hoặc để tự nổ khi hết giờ. Đòn nổ không nhân 35%. Thoát dạng đóng khe, không cộng nổ vào R.",
+    "english": "Anchor a rift for 6s. Recast to return and detonate for 72. Expiry detonates in place. Leaving this form closes it silently."
+   },
+   {
+    "title": "Va chạm đa vũ trụ",
+    "cd": 22,
+    "power": 440,
+    "type": 3,
+    "colors": [
+     "#8C1FFF",
+     "#E4C2FF"
+    ],
+    "description": "Gây 440 sát thương Vũ trụ cộng 10 cho mỗi giây tha hóa còn lại, lấy phần nguyên, tối đa cộng 170: trần 610 trước các hệ số khác. Xóa vật cản, ngắt boss 3 giây và trở về Strange thường; Q/E/F được làm mới, R về hồi chiêu 22 giây.",
+    "english": "Deal 440 + 10 per full second left, up to 610. Clear obstacles, interrupt for 3s and return to normal. R recovers in 22s."
+   }
+  ]
+ },
+ {
+  "name": "Thanos",
+  "bpm": 68,
+  "passive": "Q/E/F thắp 3 cặp đá khác nhau. Dùng lặp một phím không thay thế cặp đá còn thiếu. Chỉ khi đủ cả ba cặp mới dùng R được.",
+  "skills": [
+   {
+    "title": "Tâm ấn sức mạnh",
+    "cd": 3,
+    "power": 37,
+    "type": 3,
+    "colors": [
+     "#A749FF",
+     "#FFE550"
+    ],
+    "description": "Thắp cặp đá Q, đánh dấu 5 giây, gây 37 + 12 sát thương và thêm một hàng. Trói lính 1,4 giây. Kéo lính nhẹ hai bên vào tâm và đánh dấu.",
+    "english": "Light the Power and Mind pair. Add 12 damage, pierce two rows and mark for 5s. Bind minions for 1.4s. Draw in light foes and mark them.",
+    "englishTitle": "Mind Shackles"
+   },
+   {
+    "title": "Đổi mệnh",
+    "cd": 6,
+    "power": 0,
+    "type": 3,
+    "colors": [
+     "#DD2442",
+     "#FF913C"
+    ],
+    "description": "Thắp cặp đá E, biến đổi cổng, tường và quái giả dạng trong 3 hàng phía trước; ngắt boss một giây. Không tạo khiên và không gây sát thương trực tiếp lên boss. Hồi 15 máu. Hút 25% sát thương từ dấu.",
+    "english": "Light Reality and Soul. Rewrite gates, walls and mimics across three rows. Interrupt for 1s. Heal 15. Drain 25% of damage dealt to marks.",
+    "englishTitle": "Soul Exchange"
+   },
+   {
+    "title": "Vết nứt thời không",
+    "cd": 5.8,
+    "power": 17,
+    "type": 3,
+    "colors": [
+     "#428CFF",
+     "#64F990"
+    ],
+    "description": "Thắp cặp đá F, dịch sang làn an toàn, gây 17 sát thương, né 1,3 giây và làm chậm 2 giây. Xóa đạn ở điểm đến và soi đường 4 giây. Để lại bẫy trói và xóa đạn ở làn xuất phát.",
+    "english": "Light Space and Time. Blink to safety, evade for 1.3s and slow the road for 2s. Clear shots on arrival and reveal lanes for 4s. Leave a snare that clears shots at the origin.",
+    "englishTitle": "Spacetime Rift"
+   },
+   {
+    "title": "Vòng lặp vô cực",
+    "cd": 12,
+    "power": 94,
+    "type": 3,
+    "colors": [
+     "#C7A25E",
+     "#FBF5E6"
+    ],
+    "description": "Chỉ mở khi đã dùng đủ Q/E/F để thắp 6 đá. Gây 94 + 22 sát thương; mục tiêu đã có dấu dùng mức cộng 48 thay cho 22. Xét tối đa 6 hàng và xóa một nửa số mục tiêu thường trong vùng, ngắt boss một giây, rồi xóa trạng thái 6 đá. Hồi ngay Q, E và F. Đánh xuyên giáp kẻ còn sống sau cú búng tay.",
+    "english": "Spend all six stones. Add 22 or 48 on marks. Erase half the ordinary targets across six rows and interrupt for 1s. Reset Q, E and F. Shred survivors after the snap.",
+    "englishTitle": "Infinity Cycle"
+   }
+  ]
+ },
+ {
+  "name": "Solar Regent",
+  "bpm": 118,
+  "passive": "Máu hồi dư từ E có thể cho một lông vũ. F bắt đầu bộ lông ở một, đổi làn khác nhau trong lúc bay để đạt 3; R tiêu lông.",
+  "skills": [
+   {
+    "title": "Hỏa vũ xuyên tâm",
+    "cd": 2.5,
+    "power": 29,
+    "type": 2,
+    "colors": [
+     "#FFAB43",
+     "#FFF7D2"
+    ],
+    "description": "Gây 29 sát thương và đánh dấu 5 giây; dấu giúp R cộng 17 sát thương. Cộng 9 mỗi lông vũ. Dấu cháy thêm hai lần theo số lông vũ.",
+    "english": "Mark for 5s. A marked target takes 17 more from R. Add 9 per feather. Marks burn twice with feather scaling.",
+    "englishTitle": "Flare Lance"
+   },
+   {
+    "title": "Hồi sinh đôi cánh",
+    "cd": 7,
+    "power": 0,
+    "type": 2,
+    "colors": [
+     "#F18432",
+     "#FFE097"
+    ],
+    "description": "Hồi 22 HP. Nếu lượng hồi vượt HP tối đa, thêm một lông vũ, tối đa 3. Không tạo khiên từ phần máu dư. Giảm hồi F 2 giây. Thiêu dấu và hút 40% sát thương.",
+    "english": "Heal 22. Overhealing grants one feather. Cut 2s from F. Burn marks and drain 40% of damage.",
+    "englishTitle": "Rekindle"
+   },
+   {
+    "title": "Cánh nhật thực",
+    "cd": 5,
+    "power": 15,
+    "type": 2,
+    "colors": [
+     "#ED602A",
+     "#FFC85F"
+    ],
+    "description": "Bay 2 giây, nhận thêm một lông vũ và tích thêm khi qua tâm làn mới. Quét đạn khi cất cánh. Rải lửa đánh dấu hai làn bên.",
+    "english": "Fly for 2s. Gain a feather on takeoff and at each new lane center. Clear shots on ascent. Mark both other lanes with wing fire.",
+    "englishTitle": "Eclipse Wings"
+   },
+   {
+    "title": "Vương miện mặt trời",
+    "cd": 10,
+    "power": 87,
+    "type": 2,
+    "colors": [
+     "#49273A",
+     "#FFD373"
+    ],
+    "description": "Gây 87 + 14 mỗi lông; có dấu Q cộng thêm 17. Thêm một hàng mỗi lông và tiêu hết lông. Có 6 đợt thiêu đốt cách nhau 0,5 giây; mỗi đợt gây 12 + 4 × số lông lúc tung chiêu. Đủ lông vũ phá giáp cả ba làn. Sau 1,55 giây, hút máu từ dấu còn lại.",
+    "english": "Spend feathers for +14 and one row each. Marks add 17. Six burns follow the flight path every 0.5s for 12 + 4 per feather. Full feathers shred all lanes. Drain remaining marks at 1.55s.",
+    "englishTitle": "Solar Corona"
+   }
+  ]
+ },
+ {
+  "name": "Storm Oracle",
+  "bpm": 112,
+  "passive": "Tích tối đa 3 Điềm. Q đúng làn dự báo tích nhanh hơn; E vừa né vừa thêm Điềm và báo đường an toàn.",
+  "skills": [
+   {
+    "title": "Sét định mệnh",
+    "cd": 2.3,
+    "power": 30,
+    "type": 1,
+    "colors": [
+     "#805ADE",
+     "#E7D9FF"
+    ],
+    "description": "Gây 30 sát thương và tích một Điềm; đánh đúng làn được báo trước sẽ tích 2, tối đa 3. Đúng điềm thêm hai hàng và trói lính 1,5 giây. Đúng điềm gọi thêm sét đánh dấu sau 0,45 giây.",
+    "english": "Gain one omen or two in the predicted lane. A correct prediction adds two rows and roots minions for 1.5s. A correct omen calls a marking bolt at 0.45s.",
+    "englishTitle": "Fated Bolt"
+   },
+   {
+    "title": "Thiên nhãn",
+    "cd": 5.5,
+    "power": 0,
+    "type": 1,
+    "colors": [
+     "#76E7DC",
+     "#D7FFFE"
+    ],
+    "description": "Né xuyên đòn 1,15 giây, tích một Điềm và cho biết đường an toàn trong 4 giây. Không tạo khiên. Hồi ngay Q. Trói lính và phá đạn trên làn dự báo.",
+    "english": "Evade for 1.15s, gain one omen and reveal safe lanes for 4s. Refresh Q. Root foes and clear shots in the predicted lane.",
+    "englishTitle": "Storm Sight"
+   },
+   {
+    "title": "Dịch chuyển tinh tú",
+    "cd": 5,
+    "power": 12,
+    "type": 1,
+    "colors": [
+     "#65A0CE",
+     "#C4C2FF"
+    ],
+    "description": "Gây 12 sát thương, xuyên đòn 1,4 giây và bay 3,2 giây. Có Điềm sẽ thêm 30 sát thương và một hàng; chiêu này không tiêu Điềm. Có điềm đánh cả làn dự báo. Kéo lính nhẹ từ làn dự báo về phía mình.",
+    "english": "Phase for 1.4s and fly for 3.2s. An omen adds 30 and a row without being consumed. An omen also strikes the forecast lane. Draw in light foes from the predicted lane.",
+    "englishTitle": "Star Passage"
+   },
+   {
+    "title": "Thiên hà sụp đổ",
+    "cd": 10.5,
+    "power": 89,
+    "type": 1,
+    "colors": [
+     "#9975EB",
+     "#FFFFFF"
+    ],
+    "description": "Gây 89 + 16 mỗi Điềm, tiêu hết Điềm; đủ 3 Điềm ngắt boss một giây. Gọi thêm 3 đợt sao cách nhau 0,6 giây, mỗi đợt gây 15 + 4 × số Điềm ban đầu. Đủ điềm đánh và xóa đạn cả ba làn. Ba sao ghìm lần lượt từng làn, bắt đầu từ làn dự báo.",
+    "english": "Spend omens for +16 each. Three interrupt for 1s. Three stars hit every 0.6s for 15 + 4 per omen. Full omens sweep all lanes and clear shots. Pin each lane in turn, forecast first.",
+    "englishTitle": "Starfall"
+   }
+  ]
+ },
+ {
+  "name": "Iron Colossus",
+  "bpm": 90,
+  "passive": "E giảm sát thương bằng cơ thể thép. F phá mục tiêu tạo tối đa 3 Vết nứt cho R; không còn cơ chế nuôi khiên đứng yên.",
+  "skills": [
+   {
+    "title": "Quyền nứt thép",
+    "cd": 3.3,
+    "power": 42,
+    "type": 0,
+    "colors": [
+     "#91A0B2",
+     "#FFB361"
+    ],
+    "description": "Gây 42 sát thương. Nếu mục tiêu đang có dấu từ F: cộng 20 và thêm một hàng. Phá giáp 3 giây. Đấm lần hai sau 0,37 giây, mạnh hơn khi đang phòng thủ.",
+    "english": "Hit a marked target for +20 and pierce another row. Shred armor for 3s. A second punch at 0.37s hits harder during defense.",
+    "englishTitle": "Rivet Breaker"
+   },
+   {
+    "title": "Lõi chịu lực",
+    "cd": 6,
+    "power": 0,
+    "type": 0,
+    "colors": [
+     "#526370",
+     "#D9EDFA"
+    ],
+    "description": "Trong 3 giây, cơ thể thép giảm 65% sát thương nhận vào. Không tạo điểm khiên. Giảm hồi F 2,5 giây. Ép vỡ chướng ngại làn kề để tích vết nứt.",
+    "english": "Reduce incoming damage by 65% for 3s. Cut 2.5s from F. Crush adjacent obstacles to build faults.",
+    "englishTitle": "Reinforced Core"
+   },
+   {
+    "title": "Máy ép chiến trường",
+    "cd": 5.2,
+    "power": 18,
+    "type": 0,
+    "colors": [
+     "#E68838",
+     "#FFE5BA"
+    ],
+    "description": "Lướt né 1,2 giây, phá hố, đánh dấu 5 giây và đánh thêm một hàng. Gây 18 + 12 sát thương; nếu E đang hoạt động dùng mức cộng 24. Mỗi vật bị phá tạo một Vết nứt, tối đa 3. Ghim lính 1,6 giây. Ép lại mục tiêu có dấu, hạ gục tích thêm vết nứt.",
+    "english": "Evade for 1.2s, smash pits and mark two rows for 5s. Add 12 or 24 during E. Each destroyed object grants a fault. Pin minions for 1.6s. Crush marked foes again to earn faults on kills.",
+    "englishTitle": "Siege Press"
+   },
+   {
+    "title": "Đứt gãy liên hoàn",
+    "cd": 11,
+    "power": 84,
+    "type": 0,
+    "colors": [
+     "#9F694B",
+     "#FFD473"
+    ],
+    "description": "Gây 84 + 20 mỗi Vết nứt; có vết ngắt boss 1,15 giây. Giảm thời gian hồi Q/F mỗi chiêu một giây cho mỗi vết. Tiêu hết vết, tạo một dư chấn sau 0,65 giây gây 24 + 8 × số vết ban đầu. Có vết nứt đánh và phá hố cả ba làn. Sóng ngang phá chướng ngại hai bên khi có vết nứt.",
+    "english": "Spend faults for +20 and 1s off Q/F per fault. Any fault interrupts for 1.15s. After 0.65s the same lane takes 24 + 8 per fault. Any fault sweeps all lanes and breaks pits. Faults send a lateral wave through obstacles.",
+    "englishTitle": "Fault Cascade"
+   }
+  ]
+ },
+ {
+  "name": "Doctor Doom",
+  "bpm": 80,
+  "passive": "Nhặt 5 Rune để mở quân đoàn 2 Doombot. Các máy hỗ trợ bắn, bay và hút sự chú ý của đòn đánh; lượng lực chặn được có thể nạp cho Q/tự hủy.",
+  "skills": [
+   {
+    "title": "Tia phép Latveria",
+    "cd": 3,
+    "power": 39,
+    "type": 1,
+    "colors": [
+     "#34DE67",
+     "#DDFFC1"
+    ],
+    "description": "Gây 39 sát thương phép. Khi có 2 Doombot, mức gốc thành 67 trước bổ trợ nhờ hai phát bắn phụ; Q được thêm một hàng, bỏ qua kháng của boss và tiêu lượng lực dự trữ, tối đa cộng 38. Máy bị nhắm thay cũng có thể nạp lực dự trữ.",
+    "english": "Fire for 39. Two bots raise this to 67, pierce another row and ignore boss resistance. Spend up to 38 stored force."
+   },
+   {
+    "title": "Trường lực phân tầng",
+    "cd": 4,
+    "power": 0,
+    "type": 2,
+    "colors": [
+     "#208253",
+     "#75FFE4"
+    ],
+    "description": "Tạo 24 điểm khiên trong 2,4 giây. Trong quân đoàn, tổng khiên là 40. Khiên chặn đòn khi có máy giúp tích lực cho Q hoặc tự hủy, tối đa 38.",
+    "english": "Gain 24 shield for 2.4s or 40 with bots. Shielded hits store up to 38 force during Legion."
+   },
+   {
+    "title": "Phản lực hoán vị",
+    "cd": 4,
+    "power": 0,
+    "type": 2,
+    "colors": [
+     "#80E6C3",
+     "#C9FFEF"
+    ],
+    "description": "Bay 1,8 giây. Khi có máy: dịch sang làn an toàn và thu Rune ở mọi làn khi bay.",
+    "english": "Fly for 1.8s. With bots, shift to safety and collect runes in every lane."
+   },
+   {
+    "title": "Quân đoàn Doombot",
+    "cd": 6,
+    "power": 0,
+    "type": 2,
+    "colors": [
+     "#4DE285",
+     "#FFC471"
+    ],
+    "description": "Cần 5 Rune để gọi 2 Doombot trong 10 giây, tiêu Rune và làm mới Q/E/F. Khi có máy, Q/E/F hồi 1 giây. Nhấn R lần nữa để tự hủy, gây 86 cộng lực dự trữ qua 3 hàng. Sau 10 giây, máy tự thu hồi và không phát nổ. Có thể tích lại 5 Rune để gọi đợt sau.",
+    "english": "Spend five runes to deploy two bots for 10s. Reset Q/E/F and reduce their cooldowns to 1s. Recast to detonate across three rows for 86 plus stored force."
+   }
+  ]
+ },
+ {
+  "name": "Ghost Rider",
+  "bpm": 144,
+  "passive": "Q có mục tiêu, F và các đòn thực sự nhận trong thời gian E tích dấu tội, tối đa 3. R tiêu dấu để phán xét.",
+  "skills": [
+   {
+    "title": "Xích ngục tù",
+    "cd": 2.6,
+    "power": 35,
+    "type": 1,
+    "colors": [
+     "#92341A",
+     "#FFE681"
+    ],
+    "description": "Quất xích qua 2 hàng, gây 35 sát thương, làm chậm một giây và đánh dấu 5 giây. Có mục tiêu sẽ tích một dấu tội. Khóa lính 1,6 giây. Móc lính nhẹ hai bên vào làn xích và đánh dấu.",
+    "english": "Whip two rows, slow for 1s and mark for 5s. Hitting an enemy grants one sin. Bind minions for 1.6s. Hook and mark light enemies from the flanks.",
+    "englishTitle": "Hellbind"
+   },
+   {
+    "title": "Giáp lửa báo thù",
+    "cd": 6.3,
+    "power": 14,
+    "type": 1,
+    "colors": [
+     "#CD3214",
+     "#FF9236"
+    ],
+    "description": "Gây 14 sát thương lúc kích hoạt. Trong 3 giây, mỗi lần thực sự nhận đòn sẽ phản 16 sát thương và tích một dấu tội. Không tạo khiên. Phá giáp và giảm hồi Q 1,5 giây. Đốt dấu và hút 35% sát thương.",
+    "english": "Retaliate for 16 and gain a sin when hit for the next 3s. Shred armor and cut 1.5s from Q. Ignite marks and drain 35% of damage.",
+    "englishTitle": "Vengeance Mantle"
+   },
+   {
+    "title": "Xa lộ địa ngục",
+    "cd": 5.9,
+    "power": 24,
+    "type": 1,
+    "colors": [
+     "#FF6D12",
+     "#FFF297"
+    ],
+    "description": "Gây 24 sát thương qua 2 hàng, tích một dấu tội và cưỡi Hell Cycle trong 1,8 giây. Tốc độ ×4,5, miễn các đòn và vật cản trong lúc cưỡi; vẫn đổi làn và nhảy được. Phá hố và cộng 8 mỗi tội có sẵn. Lửa bám theo xe ba nhịp, đánh dấu kẻ trúng.",
+    "english": "Hit two rows and gain one sin. Ride for 1.8s at 4.5 times speed with immunity. Break pits and add 8 per prior sin. Three fire trails follow the bike and mark foes.",
+    "englishTitle": "Hellride"
+   },
+   {
+    "title": "Ánh nhìn phán tội",
+    "cd": 12,
+    "power": 83,
+    "type": 1,
+    "colors": [
+     "#FFA331",
+     "#FFFFCD"
+    ],
+    "description": "Gây 83 + 16 mỗi dấu, tiêu hết dấu. Đủ 3 dấu ngắt boss 0,8 giây; khi đấu Iron Man/Ultron, thay bằng khả năng phá hố và thêm một hàng. Có 6 đợt thiêu đốt cách nhau 0,5 giây; mỗi đợt gây 12 + 3 × số dấu ban đầu. Đủ tội phá giáp cả ba làn. Dấu nổ phá giáp sau 0,74 giây.",
+    "english": "Spend sins for +16 each. Three interrupt for 0.8s, or clear pits and add a row against Iron Man and Ultron. Six burns deal 12 + 3 per sin every 0.5s. Full sins shred all lanes. Marks detonate and shred at 0.74s.",
+    "englishTitle": "Penance Inferno"
+   }
+  ]
+ },
+ {
+  "name": "Moon Knight",
+  "bpm": 94,
+  "passive": "Mỗi phím Q/E/F khác nhau ghi một pha trăng. Dùng đủ cả ba để có Trăng tròn; dùng lặp một phím không thêm pha mới.",
+  "skills": [
+   {
+    "title": "Nguyệt phi tiêu",
+    "cd": 2.1,
+    "power": 29,
+    "type": 0,
+    "colors": [
+     "#A5BBD0",
+     "#FFFFF6"
+    ],
+    "description": "Phi tiêu qua 2 hàng, gây 29 sát thương và đánh dấu mục tiêu. Trúng dấu cộng 14. Phi tiêu quay lại đánh mục tiêu có dấu.",
+    "english": "Pierce two rows and mark for 5s. Light the Q phase. Marks add 14. The returning crescent strikes marks.",
+    "englishTitle": "Crescent Volley"
+   },
+   {
+    "title": "Phúc lành mặt trăng",
+    "cd": 7.4,
+    "power": 0,
+    "type": 1,
+    "colors": [
+     "#BECDDF",
+     "#FFFFFC"
+    ],
+    "description": "Hồi 28 HP, ghi nhận pha E trong chu kỳ trăng. Không tạo khiên. Từ hai pha hồi ngay F. Hai lưỡi liềm đánh dấu hai bên theo số pha đã thắp.",
+    "english": "Heal 28 and light the E phase. Two phases reset F. Flank crescents mark foes using prior phases.",
+    "englishTitle": "Lunar Blessing"
+   },
+   {
+    "title": "Nguyệt thực bổ nhào",
+    "cd": 5.4,
+    "power": 17,
+    "type": 0,
+    "colors": [
+     "#788AA5",
+     "#DDF5FF"
+    ],
+    "description": "Bay lượn 2,2 giây, gây 17 sát thương. Mục tiêu đã bị đánh dấu chịu thêm 18 và thêm một hàng. Dấu phía trước mở đòn phá giáp. Chém phá giáp mục tiêu có dấu ở hai bên.",
+    "english": "Glide for 2.2s and light the F phase. A mark adds 18 and another row. A mark ahead enables armor shred. Shred marked foes on both flanks.",
+    "englishTitle": "Eclipse Dive"
+   },
+   {
+    "title": "Trăng tròn trừng phạt",
+    "cd": 10.8,
+    "power": 89,
+    "type": 1,
+    "colors": [
+     "#DBE8F8",
+     "#FFFEDD"
+    ],
+    "description": "Gây 89 sát thương. Nếu đã dùng đủ 3 phím Q/E/F khác nhau: cộng 42, hồi 24 HP, làm mới Q, ngắt boss 0,7 giây và gọi thêm 3 đợt lưỡi liềm cách nhau 0,4 giây, mỗi đợt 22 sát thương. Sau R, chu kỳ trăng được đặt lại. Trăng tròn quét đạn và đánh cả ba làn. Ánh trăng trói các mục tiêu có dấu.",
+    "english": "Reset the phases. A full moon adds 42, heals 24, resets Q, interrupts for 0.7s and sends three crescents for 22 each every 0.4s. Full moon clears shots and hits all lanes. Moonlight binds marked foes.",
+    "englishTitle": "Full Moon Reckoning"
+   }
+  ]
+ },
+ {
+  "name": "Knull",
+  "bpm": 66,
+  "passive": "Q và F gieo một ổ tại làn hiện tại. Ba làn cho tối đa 3 ổ; E tiêu một ổ, R tiêu toàn bộ. Đổi làn mới tạo được mạng bầy đàn đầy đủ.",
+  "skills": [
+   {
+    "title": "Lưỡi kiếm cộng sinh",
+    "cd": 3,
+    "power": 41,
+    "type": 3,
+    "colors": [
+     "#161423",
+     "#BF3043"
+    ],
+    "description": "All-Black chém 3 hàng, gây 41 sát thương và gieo một ổ tại làn hiện tại. Mục tiêu đã chạm chịu thêm 3 nhịp chảy máu cách nhau 0,45 giây, mỗi nhịp 12. Chảy máu không chuyển sang địch mới. Đánh trên tổ cộng 18 và phá giáp. Các tổ khác mọc gai trói lính.",
+    "english": "Slash three rows and seed this lane. Bleed each hit target three times for 12 at 0.45s intervals. On a nest, add 18 and shred armor. Other nests grow binding spikes.",
+    "englishTitle": "Hive Blade"
+   },
+   {
+    "title": "Ngục tổ đen",
+    "cd": 6,
+    "power": 30,
+    "type": 3,
+    "colors": [
+     "#4F0A20",
+     "#FF365C"
+    ],
+    "description": "Gây 30 sát thương qua 2 hàng, làm chậm 1,8 giây và ngắt boss 1,8 giây. Nếu có ổ: tiêu một ổ, cộng 28 sát thương và tăng ngắt boss lên 2,4 giây. Không tạo khiên. Phá giáp và đánh cả làn tổ bị tiêu. Tiêu tổ hút 30% sát thương đợt sau.",
+    "english": "Bind two rows, slow and interrupt for 1.8s. Spend a nest for +28 and extend the interrupt to 2.4s. Spend a nest to shred armor and hit its lane too. Spending a nest drains 30% of follow-up damage.",
+    "englishTitle": "Hive Prison"
+   },
+   {
+    "title": "Long dực hắc ám",
+    "cd": 6.1,
+    "power": 23,
+    "type": 3,
+    "colors": [
+     "#181521",
+     "#9F1832"
+    ],
+    "description": "Gây 23 sát thương, bay 2 giây và gieo ổ ở làn cất cánh. Đánh mọi làn có tổ và trói lính 1 giây. Hai đợt gai đánh dấu các làn có tổ.",
+    "english": "Seed the takeoff lane and fly for 2s. Strike all nests and root minions for 1s. Two spike waves mark seeded lanes.",
+    "englishTitle": "Brood Flight"
+   },
+   {
+    "title": "Đàn rồng tận thế",
+    "cd": 13,
+    "power": 101,
+    "type": 3,
+    "colors": [
+     "#4A1324",
+     "#F04452"
+    ],
+    "description": "Gây 101 + 21 mỗi ổ, thêm một hàng mỗi ổ, phá hố và tiêu hết ổ. Đủ 3 ổ ngắt boss 1,1 giây. Đủ ba tổ hồi Q, E và F. Mỗi tổ gọi một rồng phá giáp cách nhau 0,21 giây.",
+    "english": "Consume nests for +21 and a row each. Dragons follow seeded lanes and clear pits. Three nests interrupt for 1.1s. Three nests reset Q, E and F. Each nest calls a shredding dragon, 0.21s apart.",
+    "englishTitle": "Dragon Dominion"
+   }
+  ]
+ },
+ {
+  "name": "Venom",
+  "bpm": 102,
+  "passive": "Q có mục tiêu và F theo dấu tích Đói, tối đa 3. E dùng một Đói để hồi nhiều hơn; R dùng hết để tăng sát thương và hồi máu.",
+  "skills": [
+   {
+    "title": "Roi săn mồi",
+    "cd": 2.5,
+    "power": 35,
+    "type": 0,
+    "colors": [
+     "#183755",
+     "#E5F6FF"
+    ],
+    "description": "Gây 35 sát thương qua 2 hàng. Có mục tiêu sẽ đánh dấu 5 giây và tích một Đói, tối đa 3. Trúng dấu cộng 7 mỗi Đói. Kéo và đánh dấu lính nhẹ ở làn kề.",
+    "english": "Lash two rows. Mark for 5s and gain one Hunger on hit. Marks add 7 per Hunger. Pull and mark nearby light foes.",
+    "englishTitle": "Predator Lash"
+   },
+   {
+    "title": "Nuốt chửng",
+    "cd": 7.5,
+    "power": 0,
+    "type": 0,
+    "colors": [
+     "#141827",
+     "#73AFD1"
+    ],
+    "description": "Có Đói: tiêu một để hồi 38 HP. Hết Đói: hồi 18 HP. Không tạo khiên. Tiêu Đói hồi ngay Q. Tiêu Đói trói các mục tiêu có dấu.",
+    "english": "Spend one Hunger to heal 38, or heal 18 when empty. Spending Hunger resets Q. Spend Hunger to bind marked prey.",
+    "englishTitle": "Devour"
+   },
+   {
+    "title": "Nanh xé giáp",
+    "cd": 4.9,
+    "power": 26,
+    "type": 0,
+    "colors": [
+     "#224C7A",
+     "#F4EEEE"
+    ],
+    "description": "Lướt né 1,4 giây và gây 26 sát thương. Vồ vào mục tiêu đã có dấu: cộng 18, thêm một hàng và tích một Đói. Phá giáp 3 giây. Cắn thêm mục tiêu có dấu và hút 35% sát thương.",
+    "english": "Evade for 1.4s. Pouncing on marked prey adds 18, another row and one Hunger. Shred armor for 3s. Bite marked prey again and drain 35%.",
+    "englishTitle": "Rending Fangs"
+   },
+   {
+    "title": "Bữa tiệc cộng sinh",
+    "cd": 11.8,
+    "power": 85,
+    "type": 0,
+    "colors": [
+     "#162943",
+     "#FF5760"
+    ],
+    "description": "Gây 85 + 15 mỗi Đói, thêm một hàng và hồi 7 HP mỗi Đói. Tiêu hết Đói, phá hố và làm mới F. Từ 2 Đói đánh cả ba làn và trói lính 2 giây. Cắn lần hai, mạnh hơn khi dưới nửa máu.",
+    "english": "Spend Hunger for +15, a row and 7 HP per stack. Break pits and reset F. Two Hunger sweep all lanes and root minions for 2s. A second bite grows stronger below half HP.",
+    "englishTitle": "Symbiote Feast"
+   }
+  ]
+ },
+ {
+  "name": "Spider-Man",
+  "bpm": 158,
+  "passive": "Né chuẩn hoặc đổi làn khi đang đu tích Đà, tối đa 3. Né chuẩn làm mới Q. Khi thực sự mất máu, Đà về 0.",
+  "skills": [
+   {
+    "title": "Tơ khóa chân",
+    "cd": 2,
+    "power": 26,
+    "type": 0,
+    "colors": [
+     "#EDF6FA",
+     "#B3CDD6"
+    ],
+    "description": "Giăng tơ qua 2 hàng, gây 26 sát thương, làm chậm 0,8 giây và đánh dấu điểm đu trong 5 giây. Trói lính 1,5 giây. Kéo lính nhẹ làn kề vào lưới.",
+    "english": "Web two rows. Slow for 0.8s and mark anchors for 5s. Bind minions for 1.5s. Pull nearby light foes into the web.",
+    "englishTitle": "Web Snare"
+   },
+   {
+    "title": "Giác quan siêu tốc",
+    "cd": 5.8,
+    "power": 0,
+    "type": 2,
+    "colors": [
+     "#FAEEE7",
+     "#F36243"
+    ],
+    "description": "Né 1,5 giây, làm chậm 2 giây và cho biết làn an toàn trong 3 giây. Không tạo khiên. Giảm hồi F 2 giây. Gạt đạn thường trên cả ba làn.",
+    "english": "Evade for 1.5s, slow for 2s and see safe lanes for 3s. Perfect dodges restore Q and build momentum. Cut 2s from F. Deflect ordinary shots across all lanes.",
+    "englishTitle": "Reflex Surge"
+   },
+   {
+    "title": "Đu tơ phản kích",
+    "cd": 4.8,
+    "power": 18,
+    "type": 0,
+    "colors": [
+     "#ABC6DC",
+     "#F8FAFF"
+    ],
+    "description": "Đu tơ 2,1 giây, gây 18 sát thương. Có dấu Q thì thêm 15. Đổi làn khi đu tích Đà. Xóa đạn và cộng 7 mỗi đà. Giật tơ ghìm kẻ có dấu theo đà đu.",
+    "english": "Swing for 2.1s. Marks add 15. Cross lane centers to build momentum. Clear shots and add 7 per momentum. Momentum powers a snare on every mark.",
+    "englishTitle": "Pendulum Kick"
+   },
+   {
+    "title": "Lưới nhện thép",
+    "cd": 10.5,
+    "power": 80,
+    "type": 0,
+    "colors": [
+     "#D8EAF9",
+     "#FFFFFF"
+    ],
+    "description": "Gây 80 + 16 mỗi Đà, thêm một hàng mỗi Đà và tiêu hết Đà. Trói/ngắt boss 2 giây; có 3 cú đánh theo sau cách nhau 0,35 giây, mỗi cú gây 15 + 4 × số Đà ban đầu. Nếu dùng khi đang đu, làm mới Q. Đủ đà phá giáp cả ba làn. Thu lưới kéo mục tiêu nhẹ có dấu về làn tung chiêu.",
+    "english": "Spend momentum for +16 and a row each. Interrupt for 2s. Three strikes deal 15 + 4 per stack every 0.35s. Swinging resets Q. Full momentum shreds all lanes. Reel marked light foes toward the cast lane.",
+    "englishTitle": "Iron Web"
+   }
+  ]
+ },
+ {
+  "name": "Magneto",
+  "bpm": 86,
+  "passive": "Tích tối đa 3 mảnh thép từ Q trúng đích, E đỡ đòn và Rune hút khi bay. Q dùng lực của thép, R tiêu toàn bộ.",
+  "skills": [
+   {
+    "title": "Pháo điện từ",
+    "cd": 2.3,
+    "power": 44,
+    "type": 2,
+    "colors": [
+     "#8B85A5",
+     "#E4EDF3"
+    ],
+    "description": "Xuyên 2 hàng, gây 44 + 6 mỗi mảnh. Trúng địch thu 1 mảnh. Khi bay xuyên giáp và thêm 1 hàng.",
+    "english": "Pierce two rows for 44 + 6 per shard. Gain one shard on hit. In flight, ignore armor and pierce a third row."
+   },
+   {
+    "title": "Lồng từ lưỡng cực",
+    "cd": 5.8,
+    "power": 32,
+    "type": 2,
+    "colors": [
+     "#713EA1",
+     "#E2BAFF"
+    ],
+    "description": "Trói 2 hàng trong 1,8 giây, gây 32 sát thương và ngắt boss. Tạo 48 khiên trong 3 giây. Mỗi lần đỡ thu 1 mảnh.",
+    "english": "Bind two rows for 1.8s, deal 32 and interrupt the boss. Shield 48 for 3s. Gain a shard per block."
+   },
+   {
+    "title": "Phi hành cảm ứng",
+    "cd": 5.6,
+    "power": 0,
+    "type": 2,
+    "colors": [
+     "#96529A",
+     "#F3D6FA"
+    ],
+    "description": "Bay 3,6 giây, hút Rune cả 3 làn. Mỗi Rune tích 1 mảnh và giảm hồi Q 0,45 giây.",
+    "english": "Fly for 3.6s and attract runes across all lanes. Each rune adds a shard and cuts 0.45s from Q."
+   },
+   {
+    "title": "Địa từ sụp đổ",
+    "cd": 11,
+    "power": 108,
+    "type": 2,
+    "colors": [
+     "#774681",
+     "#FFDDD1"
+    ],
+    "description": "Ép thép cả 3 làn, gây 108 + 22 mỗi mảnh và làm chậm 2 giây. Tiêu hết thép, nén thêm 2 lần, mỗi lần 28 + 8 mỗi mảnh. Ngắt giáp máy 2 giây.",
+    "english": "Crush all lanes for 108 + 22 per shard and slow for 2s. Spend all shards for two pulses of 28 + 8 per shard. Interrupt armored machines for 2s."
+   }
+  ]
+ },
+ {
+  "name": "Wolverine",
+  "bpm": 109,
+  "passive": "Sau khoảng 3 giây không mất máu, bắt đầu cơ chế tự hồi 2 HP theo nhịp một giây. E là hồi nhanh có thể bị ngắt; R giúp nối Q theo nhịp 1,1 giây.",
+  "skills": [
+   {
+    "title": "Vuốt xé thép",
+    "cd": 2.2,
+    "power": 32,
+    "type": 0,
+    "colors": [
+     "#D4EBFC",
+     "#A34136"
+    ],
+    "description": "Gây 32 sát thương và đánh dấu 5 giây. Địch đã có dấu chịu thêm 13 và 3 nhịp chảy máu cách nhau 0,45 giây: mỗi nhịp 9, hoặc 15 trong Cuồng nộ. Trong Cuồng nộ đánh thêm một hàng; nối Q cách 1,1 giây, dung sai 0,29 giây, cộng thêm 21. Dấu phía trước mở đòn phá giáp. Chém bồi lên dấu khi đánh lặp hoặc cuồng nộ, hút máu trong E.",
+    "english": "Mark for 5s. Repeated hits add 13 and bleed three times for 9 or 15 in Frenzy. Chain Q every 1.1s in Frenzy for +21. A mark ahead enables armor shred. Repeat or Frenzy cuts hit marks again and drain during E.",
+    "englishTitle": "Steel Ripper"
+   },
+   {
+    "title": "Bản năng sinh tồn",
+    "cd": 8,
+    "power": 0,
+    "type": 0,
+    "colors": [
+     "#E2B549",
+     "#F9F3CA"
+    ],
+    "description": "Hồi 7 HP mỗi giây trong 4 giây. Nhận sát thương thực sẽ ngắt hồi nhanh. Giảm hồi F 2 giây. Hút 65% sát thương đòn xé dấu.",
+    "english": "Heal 7 HP every second for 4s. Taking damage interrupts healing. Cut 2s from F. Drain 65% from a strike on marked prey.",
+    "englishTitle": "Survival Instinct"
+   },
+   {
+    "title": "Vồ cuồng sát",
+    "cd": 4.8,
+    "power": 25,
+    "type": 0,
+    "colors": [
+     "#9EBCD0",
+     "#FFFFFF"
+    ],
+    "description": "Lướt né 1,3 giây, gây 25 sát thương. Vồ trúng dấu sẽ cộng 22 và làm mới Q. Ghim lính 1,2 giây và cộng 18 khi cuồng nộ. Chém chéo phá giáp kẻ có dấu ở làn đáp.",
+    "english": "Evade for 1.3s. Landing on a mark adds 22 and resets Q. Pin minions for 1.2s and add 18 in Frenzy. Cross-cut marked prey in the landing lane.",
+    "englishTitle": "Feral Pounce"
+   },
+   {
+    "title": "Cuồng trảo",
+    "cd": 12,
+    "power": 76,
+    "type": 0,
+    "colors": [
+     "#F39A34",
+     "#FFF6C2"
+    ],
+    "description": "Gây 76 sát thương, hoặc thêm 24 khi địch đã có dấu. Vào Cuồng nộ 5 giây, làm mới Q và giảm hồi Q xuống 1,1 giây. Chảy máu được cường hóa trong khoảng này. Phá giáp và hồi ngay F. Ba nhát chém đánh dấu bám theo làn di chuyển.",
+    "english": "Marks add 24. Frenzy lasts 5s, resets Q and sets its cooldown to 1.1s. Shred armor and reset F. Three marking cuts follow lane changes.",
+    "englishTitle": "Berserker Rush"
+   }
+  ]
+ },
+ {
+  "name": "Loki",
+  "bpm": 98,
+  "passive": "Có tối đa 2 ảnh thế thân. Ảnh chặn đòn sẽ mất và ghi lại lực đòn gần nhất cho R; ảnh đã mất không còn tăng sát thương Q/R.",
+  "skills": [
+   {
+    "title": "Phi đao ảo ảnh",
+    "cd": 2.4,
+    "power": 32,
+    "type": 1,
+    "colors": [
+     "#CC9A3A",
+     "#62FD85"
+    ],
+    "description": "Ném dao qua 2 hàng, gây 32 + 9 mỗi ảnh đang có. Không tiêu ảnh. Mỗi bóng đánh thêm làn của nó. Bóng ném dao lần hai để ghìm lính.",
+    "english": "Throw through two rows. Add 9 per active double without consuming them. Each double covers its own lane. Doubles throw a second pinning volley.",
+    "englishTitle": "Mirror Daggers"
+   },
+   {
+    "title": "Ảnh thế thân",
+    "cd": 7.5,
+    "power": 0,
+    "type": 1,
+    "colors": [
+     "#167B41",
+     "#A9FC90"
+    ],
+    "description": "Tạo 2 ảnh trong 5 giây. Mỗi ảnh đỡ một đòn, rồi biến mất. Lưu lực đòn gần nhất: 40 nếu là đòn boss, 24 với đòn thường; không cộng dồn vô hạn. Hồi ngay Q. Bóng mới đánh dấu hai bên.",
+    "english": "Create two doubles for 5s. Each intercepts one hit. Record the last hit as 40 from a boss or 24 otherwise. Refresh Q. New doubles mark both flanks.",
+    "englishTitle": "Mirror Court"
+   },
+   {
+    "title": "Hoán vị lừa thần",
+    "cd": 5.6,
+    "power": 18,
+    "type": 1,
+    "colors": [
+     "#2CD468",
+     "#FFFFBC"
+    ],
+    "description": "Gây 18 sát thương, né 1,15 giây và đổi chỗ với điểm neo/ảnh hoặc sang làn an toàn. Thêm một ảnh, tối đa 2, làm mới thời gian ảnh lên 5 giây. Đánh cả hai đầu và trói lính 1,4 giây. Để lại bẫy phá giáp và xóa đạn ở chỗ cũ.",
+    "english": "Swap with a nearby double or blink to safety. Evade for 1.15s and add one double, refreshing the 5s duration. Hit both ends and bind minions for 1.4s. Leave a trap that shreds and clears shots.",
+    "englishTitle": "Trickster Exchange"
+   },
+   {
+    "title": "Mê cung thời gian",
+    "cd": 12,
+    "power": 85,
+    "type": 3,
+    "colors": [
+     "#49DA80",
+     "#FFDA69"
+    ],
+    "description": "Gây 85 + 20 mỗi ảnh cộng lực đòn đã ghi; tiêu tài nguyên cũ và dừng đường chạy/đồng hồ boss 1,5 giây. Hồi chiêu vẫn chạy. Sau đó để lại một ảnh mới trong 5 giây. Hai bóng phá giáp cả ba làn. Dấu nổ phá giáp khi thời gian chạy lại.",
+    "english": "Consume doubles for +20 each plus the last recorded hit. Stop the road and boss clock for 1.5s. Leave one double for 5s. Two doubles shred all lanes. Marks shatter armor as time resumes.",
+    "englishTitle": "Time Labyrinth"
+   }
+  ]
+ },
+ {
+  "name": "Ultron",
+  "bpm": 128,
+  "passive": "Q/F tạo tối đa 3 drone. Nếu còn ít nhất một drone và chưa dùng lần cứu mạng trong trận, đòn chí mạng sẽ tiêu toàn bộ drone để trở lại với 32 HP và một giây bảo hộ. Giữ drone cho cứu mạng hoặc tiêu chúng cho E/R.",
+  "skills": [
+   {
+    "title": "Tia phá giáp",
+    "cd": 2.35,
+    "power": 34,
+    "type": 2,
+    "colors": [
+     "#DF2138",
+     "#FFA680"
+    ],
+    "description": "Gây 34 sát thương qua 2 hàng và tạo một drone, tối đa 3. Nếu trước khi bắn đã có ít nhất 2 drone, đánh thêm một hàng. Có sẵn hai drone phá giáp. Mỗi drone có sẵn bắn thêm một mục tiêu bên sườn.",
+    "english": "Fire through two rows and deploy a drone. Two existing drones add a row. Two prior drones shred armor. Each prior drone fires a flank shot.",
+    "englishTitle": "Siege Beam"
+   },
+   {
+    "title": "Tái chế chiến thuật",
+    "cd": 7.4,
+    "power": 0,
+    "type": 2,
+    "colors": [
+     "#5C7284",
+     "#F04A4A"
+    ],
+    "description": "Có drone: tiêu một để hồi 32 HP. Không có drone: hồi 16 HP. Không tạo khiên. Thu drone hồi ngay Q. Drone thu về chặn đạn thường cả ba làn.",
+    "english": "Recall a drone to heal 32, or heal 16 with none. Recalling a drone resets Q. A recalled drone clears shots in every lane.",
+    "englishTitle": "Combat Recycling"
+   },
+   {
+    "title": "Phi đội xung kích",
+    "cd": 6.1,
+    "power": 19,
+    "type": 2,
+    "colors": [
+     "#703540",
+     "#FF544D"
+    ],
+    "description": "Gây 19 sát thương, bay 3,2 giây và tạo một drone. Có drone xóa đạn và cộng 10 mỗi drone có sẵn. Drone quét dấu lên hai làn còn lại.",
+    "english": "Fly for 3.2s and deploy one drone. Existing drones clear shots and add 10 each. Drones tag both other lanes.",
+    "englishTitle": "Assault Flight"
+   },
+   {
+    "title": "Giao thức hủy diệt",
+    "cd": 11.8,
+    "power": 86,
+    "type": 2,
+    "colors": [
+     "#D3132D",
+     "#FFD7C3"
+    ],
+    "description": "Nhấn: gây 86 + 13 mỗi drone, giữ drone và gọi 10 đợt hành quyết trong 5 giây; mỗi đợt gây 12 + 4 × số drone ban đầu. Giữ 0,35 giây: gây 86 + 28 mỗi drone, tiêu hết drone để dồn lực ngay và không duy trì các đợt bắn. Cả hai cách thêm một hàng mỗi drone và phá hố. Ba drone quét ba làn. Nhấn phá giáp, giữ ngắt chiêu 1,8 giây. Nhấn bắn bồi ba loạt vào dấu. Giữ trói lính theo số drone đã tiêu.",
+    "english": "Break pits and add one row per drone. Tap for +13 per drone and ten volleys of 12 + 4 per drone every 0.5s. Hold 0.35s to spend drones for +28 each instead. Three drones sweep all lanes. Tap to shred or hold to interrupt for 1.8s. Tap for three volleys at marks. Hold to bind based on drones spent.",
+    "englishTitle": "Extinction Protocol"
+   }
+  ]
+ },
+ {
+  "name": "Sentry",
+  "bpm": 76,
+  "passive": "Dạng Sentry giảm 35% sát thương nhận vào. E tích tối đa 3 Ổn định; R chuyển sang The Void với lượng dự trữ này cộng thêm 4.",
+  "skills": [
+   {
+    "title": "Quang tuyến mặt trời",
+    "cd": 2.3,
+    "power": 42,
+    "type": 2,
+    "colors": [
+     "#FFCA54",
+     "#FFFDEC"
+    ],
+    "description": "Quang tuyến gây 42 sát thương qua 2 hàng và đánh dấu 5 giây.",
+    "english": "Pierce two rows and mark for 5s."
+   },
+   {
+    "title": "Tái tạo phân tử",
+    "cd": 5.5,
+    "power": 0,
+    "type": 2,
+    "colors": [
+     "#F6B357",
+     "#FFFFF3"
+    ],
+    "description": "Hồi 18 HP và tích một điểm Ổn định, tối đa 3. Không tạo khiên.",
+    "english": "Heal 18 and gain one Stability, up to three."
+   },
+   {
+    "title": "Bứt tốc siêu thanh",
+    "cd": 4.8,
+    "power": 28,
+    "type": 2,
+    "colors": [
+     "#90CBFC",
+     "#FFF7C5"
+    ],
+    "description": "Bay 2,3 giây, gây 28 sát thương. Địch có dấu chịu thêm 24 và thêm một hàng.",
+    "english": "Fly for 2.3s. A mark adds 24 and another row."
+   },
+   {
+    "title": "Giải phóng The Void",
+    "cd": 1.5,
+    "power": 92,
+    "type": 3,
+    "colors": [
+     "#10101A",
+     "#F6D673"
+    ],
+    "description": "Gây 92 sát thương Vũ trụ, chuyển sang The Void và làm mới Q/E/F. Quái/vật cản thường trong vùng có thể bị xóa thành bóng và hồi 3 HP mỗi mục tiêu. Thêm 4 điểm điều khiển vào lượng Ổn định đang có, tối đa khởi đầu 7 nếu đã tích đủ 3. Hồi chiêu R lần vào Void là 1,5 giây.",
+    "english": "Enter the Void with Stability plus four control points. Reset Q/E/F. Heal 3 per erased target. R recovers in 1.5s."
+   }
+  ]
+ },
+ {
+  "name": "The Void",
+  "bpm": 76,
+  "passive": "Mỗi Q/E/F tiêu một điểm điều khiển. Hết điểm sau khi dùng chiêu sẽ tự trở về Sentry, không nhận hồi máu của R; Q/E/F được làm mới và R hồi 12 giây. The Void không có giảm 35% sát thương của dạng Sentry. R chủ động trở về có thể hồi máu theo điểm còn lại.",
+  "skills": [
+   {
+    "title": "Bàn tay Hư Vô",
+    "cd": 2.1,
+    "power": 52,
+    "type": 3,
+    "colors": [
+     "#131522",
+     "#D0E4EE"
+    ],
+    "description": "Gây 52 sát thương Vũ trụ qua 3 hàng và đánh dấu vết rạn 5 giây. Xóa quái/vật cản thường thành bóng, hồi 3 HP mỗi mục tiêu bị xóa; boss chỉ nhận sát thương, không bị xóa.",
+    "english": "Reach three rows and fracture for 5s. Erase ordinary targets and heal 3 each."
+   },
+   {
+    "title": "Xúc tu vô tận",
+    "cd": 5,
+    "power": 38,
+    "type": 3,
+    "colors": [
+     "#30263A",
+     "#ECE9DB"
+    ],
+    "description": "Gây 38 sát thương qua 2 hàng, ngắt boss 1,2 giây. Có vết rạn thì cộng 16 sát thương và thêm một hàng. Có thể xóa mục tiêu thường thành bóng; không tạo khiên.",
+    "english": "Reach two rows and interrupt for 1.2s. Fractures add 16 and another row. Erasing does not heal."
+   },
+   {
+    "title": "Khe nứt bóng tối",
+    "cd": 4.5,
+    "power": 32,
+    "type": 3,
+    "colors": [
+     "#14131E",
+     "#ADBADF"
+    ],
+    "description": "Bay/xuyên vùng nguy hiểm 2 giây, gây 32 sát thương qua 2 hàng, làm chậm 1,8 giây. Có dấu thì thêm 26 sát thương và tiêu dấu. Có thể xóa mục tiêu thường thành bóng.",
+    "english": "Cross two rows, phase and fly for 2s and slow for 1.8s. Consume a fracture for +26."
+   },
+   {
+    "title": "Bình minh triệu mặt trời",
+    "cd": 12,
+    "power": 88,
+    "type": 2,
+    "colors": [
+     "#F6B849",
+     "#FFFEF5"
+    ],
+    "description": "Gây 88 sát thương Năng lượng qua 3 hàng, trở về Sentry và hồi 14 + 5 mỗi điểm điều khiển còn lại trước khi đổi dạng. Làm mới Q/E/F; R sau khi trở về hồi 12 giây.",
+    "english": "Strike three rows and return to Sentry. Heal 14 + 5 per remaining point. Reset Q/E/F. R recovers in 12s."
+   }
+  ]
+ }
+]

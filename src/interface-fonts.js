@@ -1,0 +1,4 @@
+const css=`
+html{font-synthesis:none}html[lang=vi] :is(#commandTitle,.hubSectionTitle,.hubBody h3,.hubMission strong,.hubBuild strong,.hubArtViewer h3,#trainingCoach strong,#label,#best,#toast,#galleryButton,#trial,#practiceHdr,#bossSkill,#boss,#sheet article button,.bookHead h2,.bookTabs button,.draftName,.draftBox h2,.achMeta b){font-family:Manrope,Arial,sans-serif;font-weight:600;letter-spacing:.015em}html[lang=vi] body:not([data-mode=menu]) #subtitle{font-family:Manrope,Arial,sans-serif;font-weight:600;letter-spacing:.07em}html[lang=vi] .hubSectionTitle{line-height:1.4}html[lang=vi] #commandTitle{line-height:1.35}#menu h1{background:none;color:#d3dfc9;filter:drop-shadow(0 5px 8px #000b);letter-spacing:-.03em}
+`
+export function installInterfaceFonts(){const style=document.createElement('style');style.textContent=css;document.head.append(style)}

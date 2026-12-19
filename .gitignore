@@ -1,0 +1,8 @@
+node_modules/
+_site/
+dist/
+*.log
+*.pcm
+.DS_Store
+Thumbs.db
+.impeccable/hook.cache.json
