@@ -1,4 +1,6 @@
-﻿# Crownfall Heroes Nexus
+# Crownfall Heroes Nexus
+
+[![Crownfall Heroes Nexus ensemble featuring Gambit, Classic Spider-Man and Cyclops](artwork/wallpaper.webp)](https://thelawer.github.io/Doomday_X/)
 
 **[Play in your browser](https://thelawer.github.io/Doomday_X/)** · [Download the offline game](https://raw.githubusercontent.com/thelawer/Doomday_X/main/Crownfall-Nexus.html) · [Controls](#controls) · [Hero guide](#hero-guide) · [Build and test](#build-and-test)
 
@@ -66,6 +68,14 @@ The two Spider-Man suits occupy separate slots. The Void and Darkhold are transf
 | Gambit | Cast from each lane to complete your hand. Hold for 0.35 seconds for alternate moves. A full-hand R interrupts and pierces armor. |
 | Spider-Man · Classic | Catch shots with E, switch lanes during F to strengthen the landing kick, then fling stored shots with R. |
 | Cyclops | Hold a lane for 1.2 seconds to focus Q. Aim through weak targets so excess force reaches the next row. |
+
+### Key art
+
+The poster and wallpaper feature the in-game 3D models, including The Void and Darkhold Strange. The eclipse background was created with ImageGen.
+
+[Landscape ? 3840 ? 2160](artwork/wallpaper.webp) ? [Portrait ? 2400 ? 3600](artwork/poster.webp)
+
+<a href="artwork/poster.webp"><img src="artwork/poster.webp" width="440" alt="Doctor Doom above the heroes under a solar eclipse"></a>
 
 ### Skill gallery
 
